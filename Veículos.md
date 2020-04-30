@@ -119,13 +119,13 @@ Permite que o veículo passe no pedágio sem que o condutor precise utilizar o c
 
 Embora cada veiculo venha com uma placa padrão 1ABC234, contendo três letras e quatro números, você poderá personalizar sua placa, colocando um texto que desejar com 8 letras ou números. As placas personalizadas existem na vida real, por exemplo no estado da Califórnia, um proprietário de um veiculo pode comprar uma placa e por seu nome por exemplo. As placas personalizadas só funcionam no seu veiculo. Se caso você venda seu veiculo para um outro jogador ou para a concessionária, a placa é resetada e colocada no formato original.
 
-Uma placa personalizada pode ser adquirida com um pacote premium, com beneficio acumulativo, aos moldes de um namechange ou numberchange. Porém, diferente do namechange e numberchange, o beneficio só pode ser usado com um pacote ativo em sua conta. Em casos em que você fique sem pacote, a placa personalizada irá continuar no veiculo, porém será cobrado um imposto especial de $200 a cada paycheck pela placa personalizada.
+Uma placa personalizada pode ser adquirida com um pacote premium, com beneficio acumulativo, aos moldes de uma mudança de nome ou mudança de número. Porém, diferente de um mudança de nome e mudança de número, o beneficio só pode ser usado com um pacote ativo em sua conta. Em casos em que você fique sem pacote, a placa personalizada irá continuar no veiculo, porém será cobrado um imposto especial de $200 a cada paycheck pela placa personalizada.
 
 **Requisitos:**
 * 1x Mudança de placa personalizada;
 * $5,000.
 
-Para evitar troll's e jogadores sem senso algum, o sistema conta com uma lista de aprovação de placas solicitadas. Um Game Admin poderá aceitar/recusar uma placa solicitada. No ato da compra da placa os requisitos são removidos de sua conta e são "congelados" na lista de solicitação, após a aprovação do administrador a placa é inserida. Se caso a placa for recusada, os requisitos são devolvidos ao jogador. O refundo automático deste sistema funciona com o jogador on-line e off-line.
+Para evitar trolls e jogadores sem senso algum, o sistema conta com uma lista de aprovação de placas solicitadas. Um Game Admin poderá aceitar/recusar uma placa solicitada. No ato da compra da placa os requisitos são removidos de sua conta e são "congelados" na lista de solicitação, após a aprovação do administrador a placa é inserida. Se caso a placa for recusada, os requisitos são devolvidos ao jogador. O refundo automático deste sistema funciona com o jogador on-line e off-line.
 
 ## Comandos
 
@@ -153,7 +153,7 @@ Estaciona seu veiculo na vaga adquirida a partir do **/v comprarvaga**.
 Compra um "espaço" para estacionar seu veiculo, este espaço irá ser o estacionamento do seu veiculo, sempre que ele for spawnado ele irá aparecer lá. Apenas próximo a estacionamentos ou próximo a área de atuação de sua facção você irá conseguir comprar uma vaga para seus veículos.
 
 ### /v upgrade
-Exibe a lista de upgrade para a lataria, immobiliser, seguro, alarme e trava. **É utilizado exclusivamente na concessionária.**
+Exibe a lista de upgrade para a lataria, immobilizer, seguro, alarme e trava. **É utilizado exclusivamente na concessionária.**
 
 ### /v spawn
 Da spawn no seu veículo a partir do ID obtido no **/v listatexto**. Se você deseja spawnar um veículo mais rapidamente, basta usar o comando **/v lista** e clicar em cima do referido veículo.
@@ -177,7 +177,7 @@ Deleta seu veiculo da sua lista sem lhe dar nada em troca.
 Vende seu veiculo na concessionária com base no estado dele. Este comando avalia todos os aspectos do veículo para obter o preço para oferecer ao jogador em troca do veículo. **É utilizado exclusivamente na concessionária.**
 
 ### /v comprar
-Exibe a lista de categorias e veiculos disponíveis para compra na concessionária. **É utilizado exclusivamente na concessionária.**
+Exibe a lista de categorias e veículos disponíveis para compra na concessionária. **É utilizado exclusivamente na concessionária.**
 
 ### /v portamalas
 Abre ou fecha o porta-malas de seu veiculo. Se você não for proprietário do veículo ou não possuir as chaves dele motor obrigatoriamente deve está ligado para abrir o porta-malas. A trava do veículo deve está destrancada para ser usado.
