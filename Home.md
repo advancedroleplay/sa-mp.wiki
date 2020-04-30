@@ -7,4 +7,4 @@ A Wiki do Advanced Roleplay tem como principal proposito unir informações téc
 * Nome
 * Stats
 * Inventário
-* Finanças
+* Finanças.
