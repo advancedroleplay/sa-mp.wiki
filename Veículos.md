@@ -109,6 +109,9 @@ I | Descarga elétrica em 100 segundos após a violação do sistema de igniçã
 II | Descarga elétrica em 75 segundos após a violação do sistema de ignição.
 III | Descarga elétrica em 40 segundos após a violação do sistema de ignição.
 
+### Sun Pass
+Permite que o veículo passe no pedágio sem que o condutor precise utilizar o comando **/abrirpedagio** na cabine. Este benefício só está presente em pedágios que estão em vias com mão dupla de mesm sentido. **Este benefício só funciona para jogadores premium**.
+
 ### Placa personalizada
 
 <p align="center"><img src="https://i.imgur.com/x2yxJuo.png" width="350" height="321"></p>
@@ -123,3 +126,58 @@ Uma placa personalizada pode ser adquirida com um pacote premium, com beneficio 
 * $5,000.
 
 Para evitar troll's e jogadores sem senso algum, o sistema conta com uma lista de aprovação de placas solicitadas. Um Game Admin poderá aceitar/recusar uma placa solicitada. No ato da compra da placa os requisitos são removidos de sua conta e são "congelados" na lista de solicitação, após a aprovação do administrador a placa é inserida. Se caso a placa for recusada, os requisitos são devolvidos ao jogador. O refundo automático deste sistema funciona com o jogador on-line e off-line.
+
+## Comandos
+
+### /v lista
+
+A lista de veículos poderá ser acessada a partir do comando **/v lista**. Os veículos que o jogador possuir estão disponíveis nesta lista e ele poderá spawna-lo para usa-lo a partir dela.
+
+<p align="center"><img src="https://i.imgur.com/FoVuM8Y.jpg" width="500" height="259"></p>
+<p align="center">Lista de veículos</p>
+
+**Legenda**
+* Cinza - veiculo estacionado.
+* Verde - veiculo spawnado.
+* Vermelho - veiculo spawnado e apreendido.
+
+Um jogador de forma padrão poderá ter até seis veículos em sua posse, este limite foi inserido em 2016. Existem jogadores que acumularam mais do que seis veículos antes do período. De forma nativa o jogador só poderá ter dois veículos spawnados ao mesmo tempo e o premium poderá aumentar este limite.
+
+### /v listatexto
+Exibe os veículos dos quais você é proprietário em forma de texto, exibindo os ID's de Registro e ID's Reais.
+
+### /v estacionar
+Estaciona seu veiculo na vaga adquirida a partir do **/v comprarvaga**.
+
+### /v comprarvaga
+Compra um "espaço" para estacionar seu veiculo, este espaço irá ser o estacionamento do seu veiculo, sempre que ele for spawnado ele irá aparecer lá. Apenas próximo a estacionamentos ou próximo a área de atuação de sua facção você irá conseguir comprar uma vaga para seus veículos.
+
+### /v upgrade
+Exibe a lista de upgrade para a lataria, immobiliser, seguro, alarme e trava. **É utilizado exclusivamente na concessionária.**
+
+### /v spawn
+Da spawn no seu veículo a partir do ID obtido no **/v listatexto**. Se você deseja spawnar um veículo mais rapidamente, basta usar o comando **/v lista** e clicar em cima do referido veículo.
+
+### /v trancar
+Tranca e destranca a trava de seu veiculo.
+
+### /v stats
+Exibe os stats individual do seu veiculo, exibindo as informações principais como, modelo, vida útil da bateria, motor e milhas rodadas, além de exibir os níveis dos upgrades em seu veiculo.
+
+### /v copiarchave
+Faz uma cópia da chave de seu veiculo, com isso o jogador poderá ligar/desligar o motor e trancar/destrancar a trava veicular.
+
+### /v resetarchaves
+Muda a combinação da trava e deleta todas as chaves existentes daquele veículo.
+
+### /v deletar
+Deleta seu veiculo da sua lista sem lhe dar nada em troca.
+
+### /v venderconce
+Vende seu veiculo na concessionária com base no estado dele. Este comando avalia todos os aspectos do veículo para obter o preço para oferecer ao jogador em troca do veículo. **É utilizado exclusivamente na concessionária.**
+
+### /v comprar
+Exibe a lista de categorias e veiculos disponíveis para compra na concessionária. **É utilizado exclusivamente na concessionária.**
+
+### /v portamalas
+Abre ou fecha o porta-malas de seu veiculo. Se você não for proprietário do veículo ou não possuir as chaves dele motor obrigatoriamente deve está ligado para abrir o porta-malas. A trava do veículo deve está destrancada para ser usado.
