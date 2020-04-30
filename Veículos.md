@@ -1,7 +1,6 @@
 # Veículos
 
 ## Concessionária
-
 A concessionária é uma das principais peças de roleplays para os jogadores do servidor, principalmente para aqueles que se envolvem em roleplays veiculares. O antigo sistema era dividido em concessionárias por tipos de veículos, cada concessionária tinha um dono, com essa reformulação, a concessionária irá ficar em um lugar só, porém irá ter todos os tipos de veículos divididos em categorias.
 
 <p align="center"><img src="https://i.imgur.com/qO9tbDz.png" width="500" height="282"></p>
@@ -13,3 +12,114 @@ A facilidade de uso é um dos objetivos. Cada veiculo, antes de ser comprado, po
 
 Se você adquirir um veiculo terrestre, ele será estacionado no estacionamento em Mulholland numa das 250 vagas disponíveis. Se você adquirir um veiculo de aéreo, ele será estacionado no aeroporto. Se você adquirir um veiculo aquático, ele será estacionado no canal de Marina.
 
+## Atributos
+### Motor veicular
+O motor do veiculo é uma peça fundamental no mesmo, sendo assim, seu desgaste é notável com o passar dos tempos. Existem quatro categorias de motores e engrenagens. Um motor normal começa com o 100% (100.000) de vida útil, um motor mediano possui 50% (50.000) de vida útil e um motor que necessita de manutenção, 10% (10.000) de vida útil. Quando o motor atingir 5% (5.000) de vida útil, o veiculo poderá desligar-se sozinho no dia-dia ou "morrer" enquanto ligado. Veículos sedans utilizam o fonte de energia proveniente da gasolina e veículos do tipo SUV utilizam o Diesel, as aeronaves utilizam fontes de energias provenientes do turbo/querosene.
+
+A vida útil do motor diminui em 0.001 a cada 1 minuto enquanto o veiculo estiver ligado. O motor do veiculo é afetado quando sofrer danos físicos , tendo diminuição de 0.005 em cada colisão. Se seu carro ficar com 300.0 de HP ou desabilitado ele irá perder 0.030 de vida útil no motor no momento do desligamento do motor.
+
+Um motor ou engrenagens poderão ser comprados em mecânicas do servidor. Bicicletas e veículos que não tem um motor físico utilizam engrenagens.
+
+### Bateria
+A bateria é a peça vital para a utilização de um veiculo, sendo necessário uma bateria carregada para ter um veiculo com suas funcionalidades ativas. Uma bateria cheia começa com 100% (100.000) de vida útil, uma bateria mediana possui 50% (50.000) de vida útil e uma bateria que necessita de manutenção 10% (10.000). Quando a bateria atingir os 5% (5.000) de vida útil, o /v luzes não irá funcionar. Se caso a bateria chegue a 0% o motor não irá ligar.
+
+A vida útil da bateria diminui em 0.001 a cada partida do veiculo, e a cada 1 minuto enquanto o veiculo estiver com os faróis ligados.
+
+A bateria pode ser substituída em qualquer mecânica do servidor. Bicicletas e veículos que não tem um sistema de luzes ou não utilizam um sistema "eletrônico" possuem bateria infinita, ou seja, ela nunca irá diminuir, sempre será 100%.
+
+### Milhas
+As milhas rodadas serão registradas em seu veiculo, cada vez que você apertar no acelerador e mover seu veiculo, a contagem irá aumentar, sendo fiel ao sistema métrico, ou seja, 1 mile são 1,600 metros no jogo.
+
+Veículos com a contagem de milhas alta serão considerados velhos, porém diferente do modelo brasileiro, um veiculo com 100.000 milhas contadas não é considerado velho, devido as pistas dos EUA, um veiculo com essa contagem é considerado semi-novo. Porém um com 500.000 até 1.000.000 é considerado obsoleto devido a sua contagem, valendo menos no mercado in-character.
+
+### Combustível
+Cada veiculo possui sua fonte de combustível, como explicado no inicio do tópico, os veículos são abastecidos por gasolina, diesel e turbo/querosene. Cada modelo veicular possui uma autonomia diferente, sendo assim, um Manana irá fazer mais milhas com um litro de gasolina do que um SuperGT, por exemplo. As motos possuem as maiores autonomias , porém os veículos movidos a Diesel possuem um rendimento maior e um tanque também um pouco maior dos que os veículos tradicionais. Cada veiculo possui um limite de quantidade de galões de combustível que suportará no veiculo, caminhões e aviões possuem os maiores tanques de combustível.
+
+**Unidade de medição:** Galão
+
+**Método de dedução de consumo:** Peso do veículo, velocidade média e máxima.
+
+### Dedução de dano na bateria e motor
+Como você já deve ter lido, os veiculos possuem bateria e motor, que com o passar do tempo, precisam de reparo. Para aumentar o realismo, o sistema conta com uma dedução de dano na bateria e no motor com base nos danos do veiculo, por exemplo se veiculo sofrer algum dano a bateria e motor também irão sofre-lo.
+
+**HP_Veiculo > 550.0 e HP_Veiculo < 649.0**
+* Motor diminuirá vehicle_health_loss/125.0;
+* Bateria diminuirá vehicle_health_loss/150.0.
+
+**HP_Veiculo > 340.0 e HP_Veiculo < 549.0**
+* Motor diminuirá vehicle_health_loss/100.0;
+* Bateria diminuirá vehicle_health_loss/125.0.
+
+**HP_Veiculo > 300.0 e HP_Veiculo < 339.0**
+* Motor diminuirá vehicle_health_loss/75.0;
+* Bateria diminuirá vehicle_health_loss/100.0.
+
+**HP_Veiculo < 300.0**
+* Motor diminuirá 10.0 (10%);
+* Bateria diminuirá 10.0 (10%).
+
+## Customização
+### Trava
+Cada veiculo terá uma trava de nível padrão, não importando se é novo, quebrado ou velho. A trava de nível padrão será comum em todos os veículos do servidor. Para os criminosos existe uma maneira de quebrar uma trava veicular a partir do comando **/trava**. 
+
+O nível da trava influencia diretamente no tempo em que o criminoso terá que esperar para que o veículo seja violado. De forma padrão a trava resiste por 60 segundos.
+
+Nível | Benefícios
+------------ | -------------
+I | A trava resiste por 120 segundos a tentativa de arrombamento.
+II | A trava resiste por 180 segundos a tentativa de arrombamento.
+III | A trava resiste por 240 segundos a tentativa de arrombamento.
+
+### Alarme
+Apesar de uma necessidade, você terá que comprar um alarme para o seu veiculo para enviar sinais caso haja alguma violação no mesmo. Diferente dos demais atributos, este não tem um nível padrão, sendo apenas instalado caso o proprietário queira. Então, se você não tem um alarme instalado em seu veiculo, o criminoso terá muito mais facilidade em roubar seu veiculo, por isso, mantenha sempre em mente que um alarme poderá ajuda-lo. Lembre-se que, quanto maior o nível de alarme, mais sinais e diferentes atributos ele dará a você.
+
+O alarme sonoro padrão do SA:MP possui uma ligação direta com o sistema de trava, ou seja, se caso você possuir os dois eles irão funcionar em harmonia.
+
+Nível | Benefícios
+------------ | -------------
+I | Alarme sonoro do veiculo (padrão do SAMP).
+II | Alarme sonoro do veiculo (padrão do SAMP) e envio de SMS do monitoramento do alarme para o proprietário do veiculo.
+III | Alarme sonoro do veiculo (padrão do SAMP), envio de SMS do monitoramento do alarme para o proprietário do veiculo e alerta para a polícia com a localização do veiculo e envia um checkpoint para a posição onde o veiculo se encontra.
+
+### Seguro
+Cada veiculo possuirá três níveis de seguros, que possuem benefícios diferentes e melhores do que o outro. Quanto maior o nível do seguro, melhor será seus benefícios e mais caro ele será. Os seguros não irão interferir no emprego de mecânico, porém serão uma alternativa para os jogadores que querem investir em seu veiculo pessoal.
+
+Os valores dos seguros são proporcionais aos preços da concessionária.
+
+Nível | Preço em % | Benefícios
+------------ | ------------- | -------------
+I | 10% | Restaura o HP do veiculo ao máximo após ser spawnado e taxa para recuperar o veículo destruído em 4% do preço do veículo.
+II | 25% | Restaura o HP do veiculo ao máximo após ser spawnado, restaura a lataria do veiculo por completo ao ser spawnado e taxa para recuperar o veículo destruído em 2% do preço do veículo.
+III | 40% | Restaura o HP do veiculo ao máximo após ser spawnado, restaura a lataria do veiculo por completo ao ser spawnado e isenção de pagamento de taxa para recuperar o veículo destruído
+
+### Taxa de recuperação veicular
+Seu veículo tem uma limitação de dez vezes em que ele é totalmente destruído. Ao atingir o limite de vezes destruído ele só poderá ser spawnado e usado mediante uma paga de taxa de recuperação, esta taxa varia de acordo o seguro contratado. Se você não possui seguro contratado o valor será 7% do valor do veículo na concessionária.
+
+### Immobilizer
+Embora cada veiculo tenha um sistema de proteção contra ligações diretas, os immobilizers ainda continuam sendo uma grande necessidade em manter os "Car Jackers" (ladrões de veículos) sob controle. Lembre-se que para ligar um veiculo, é necessário desembaralhar 5 palavras. O nível do immobilizer irá definir quanto tempo o Car Jacker terá para completar todas as palavras, antes de levar um choque.
+
+<p align="center"><img src="https://i.imgur.com/nHe4pit.png" width="500" height="178"></p>
+<p align="center">Car Jacker tentando fazer uma ligação direta</p>
+
+Quanto maior o nível do immobilizer, menos tempo o Car Jacker terá para completar a tarefa. Esta é uma das maneiras que dificultam um ladrão de roubar seu veiculo quando estiver em algum local. De forma padrão sem a instalação do immobilizer o choque ocorrerá em 125s.
+
+Nível | Benefício
+------------ | -------------
+I | Descarga elétrica em 100 segundos após a violação do sistema de ignição.
+II | Descarga elétrica em 75 segundos após a violação do sistema de ignição.
+III | Descarga elétrica em 40 segundos após a violação do sistema de ignição.
+
+### Placa personalizada
+
+<p align="center"><img src="https://i.imgur.com/x2yxJuo.png" width="350" height="321"></p>
+<p align="center">Exemplos de placas</p>
+
+Embora cada veiculo venha com uma placa padrão 1ABC234, contendo três letras e quatro números, você poderá personalizar sua placa, colocando um texto que desejar com 8 letras ou números. As placas personalizadas existem na vida real, por exemplo no estado da Califórnia, um proprietário de um veiculo pode comprar uma placa e por seu nome por exemplo. As placas personalizadas só funcionam no seu veiculo. Se caso você venda seu veiculo para um outro jogador ou para a concessionária, a placa é resetada e colocada no formato original.
+
+Uma placa personalizada pode ser adquirida com um pacote premium, com beneficio acumulativo, aos moldes de um namechange ou numberchange. Porém, diferente do namechange e numberchange, o beneficio só pode ser usado com um pacote ativo em sua conta. Em casos em que você fique sem pacote, a placa personalizada irá continuar no veiculo, porém será cobrado um imposto especial de $200 a cada paycheck pela placa personalizada.
+
+**Requisitos:**
+* 1x Mudança de placa personalizada;
+* $5,000.
+
+Para evitar troll's e jogadores sem senso algum, o sistema conta com uma lista de aprovação de placas solicitadas. Um Game Admin poderá aceitar/recusar uma placa solicitada. No ato da compra da placa os requisitos são removidos de sua conta e são "congelados" na lista de solicitação, após a aprovação do administrador a placa é inserida. Se caso a placa for recusada, os requisitos são devolvidos ao jogador. O refundo automático deste sistema funciona com o jogador on-line e off-line.
