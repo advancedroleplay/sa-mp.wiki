@@ -25,12 +25,13 @@ O MDC carrega a responsabilidade de trazer realismo para o servidor, agindo como
 O *Mobile Data Computer* pode ser acessado em:
 
 #### Estações policiais;
-As [estações policiais](https://github.com/advancedroleplay/sa-mp/wiki) do [Los Santos Police Department](https://github.com/advancedroleplay/sa-mp/wiki) são localizadas dos dois lados da cidade - leste e oeste. Membros do LSPD e de outras facções policiais e jurídicas podem entrar nas estações e utilizar o comando **/mdc**. Funcionará para todos.
+As [estações policiais](https://github.com/advancedroleplay/sa-mp/wiki/Esta%C3%A7%C3%B5es-Policiais) do [Los Santos Police Department](https://github.com/advancedroleplay/sa-mp/wiki/Los-Santos-Police-Department) são localizadas dos dois lados da cidade - leste e oeste. Membros do LSPD e de outras facções policiais e jurídicas podem entrar nas estações e utilizar o comando **/mdc**. Funcionará para todos.
 
 #### San Andreas Correctional Facility;
-Enquanto no interior do presídio [San Andreas Correctional Facility](https://github.com/advancedroleplay/sa-mp/wiki), pode-se utilizar o *Mobile Data Computer*. Apesar do interior do presídio ser extenso, o único setor que não pode-se usar o MDC é o [Processing](https://github.com/advancedroleplay/sa-mp/wiki).
-#### Construção central do Department of Justice e sede do Bureau of Investigation;
-A construção do [Department of Justice](https://github.com/advancedroleplay/sa-mp/wiki) e sede do [Bureau of Investigation](https://github.com/advancedroleplay/sa-mp/wiki) pode ser usada por qualquer membro de qualquer facção policial e/ou jurídica para acessar o **Mobile Data Computer**.
+Enquanto no interior do presídio [San Andreas Correctional Facility](https://github.com/advancedroleplay/sa-mp/wiki/San-Andreas-Correctional-Facility), pode-se utilizar o *Mobile Data Computer*. Apesar do interior do presídio ser extenso, o único setor que não pode-se usar o MDC é o [Processing](https://github.com/advancedroleplay/sa-mp/wiki/San-Andreas-Correctional-Facility#processing).
+
+#### O prédio do Department of Justice;
+O prédio do [Department of Justice](https://github.com/advancedroleplay/sa-mp/wiki/Department-of-Justice) pode ser usada por qualquer membro de qualquer facção policial e/ou jurídica para acessar o **Mobile Data Computer**.
 
 #### Qualquer veículo policial ou de facção jurídica;
 Veículos com atributos pertencidos a facções policiais ou jurídicas possuem o comando **/mdc** habilitado. Para utilizar, basta entrar no veículo e digitar o comando.
