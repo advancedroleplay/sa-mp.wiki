@@ -13,7 +13,7 @@
 
 ## O Computador de Bordo
 
-<img src="http://image.prntscr.com/image/3cf2d365abc64797af292aba9864cb45.png" width="350" align="left">
+<img src="https://i.imgur.com/YNQVolZ.png" width="350" align="left">
           
 O **Computador de Bordo**, ou *Mobile Data Computer* (MDC), é o recurso principal usado pelas **facções policiais e jurídicas** do servidor. É usado pelo [Los Santos Police Department](https://github.com/advancedroleplay/sa-mp/wiki/Los-Santos-Police-Department), [Department of Justice](https://github.com/advancedroleplay/sa-mp/wiki/Department-of-Justice) e [Department of Corrections](https://github.com/advancedroleplay/sa-mp/wiki/Department-of-Corrections).
 
@@ -39,14 +39,14 @@ Veículos com atributos pertencidos a facções policiais ou jurídicas possuem 
 O **Mobile Data Computer** é usado para vários propósitos pelas facções que tem acesso a ele.
 
 ### Pesquisa por nome
-<img src="http://image.prntscr.com/image/0681fb91ab034851be6200889bc34119.png" width="336" height="370" align="left">
+<img src="https://i.imgur.com/l39mBnD.png" width="336" height="370" align="left">
 
 Para pesquisar ou checar os dados de algum indivíduo, acesse o **MDC** e acesse a aba de **Pesquisa por nome**. Abrirá um pequeno *pop-up* para que você possa pesquisar o nome da pessoa. **O nome do personagem que você procura deve ser digitado com a underline entre o nome e último nome incluída**. Ao pressionar *Enter*, esta é a janela que irá aparecer:
 
 
 Você pode clicar no botão **Imprimir** para que os dados apareçam no chat.
 
-<p align="left"><img src="https://cdn.discordapp.com/attachments/547596224849772568/705635659876007956/spencer_bradley_o_brabo.png" width="300"></p>
+<p align="left"><img src="https://i.imgur.com/1k6x6RU.png" width="300"></p>
 
 
 Você também pode clicar no botão "**Fechar**" para simplesmente fechar a janela. Se quiser voltar para a janela que você estava antes de fechar, deverá digitar tudo novamente.
