@@ -1,14 +1,14 @@
 
 # Mobile Data Computer
 
-* [O Computador de Bordo](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#O-Computador-de-Bordo)
-   * [Acesso](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#Acesso)
-* [Funções](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#)
-   * [Pesquisa por nome](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#Pesquisa-por-nome)
-   * [Pesquisa por placa](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#Pesquisa-por-placa)
-   * [Registros de chamadas emergenciais](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#milhas)
-   * [Controle de prisões](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#combust%C3%ADvel)
-   * [Controle de procurados](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#dedu%C3%A7%C3%A3o-de-dano-na-bateria-e-motor)
+* [O Computador de Bordo](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#o-computador-de-bordo)
+   * [Acesso](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#acesso)
+* [Funções](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#fun%C3%A7%C3%B5es)
+   * [Pesquisa por nome](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#pesquisa-por-nome)
+   * [Pesquisa por placa](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#pesquisa-por-placa)
+   * [Registros de chamadas emergenciais](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#registros-de-chamadas-emergenciais)
+   * [Controle de prisões](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#controle-de-pris%C3%B5es)
+   * [Controle de procurados](https://github.com/advancedroleplay/sa-mp/wiki/Mobile-Data-Computer#controle-de-procurados)
 ***
 
 ## O Computador de Bordo
