@@ -30,6 +30,9 @@
    * [/v venderconce](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#v-venderconce)
    * [/v comprar](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#v-comprar)
    * [/v portamalas](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#v-portamalas)
+* [Limites](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#limites)
+* [Outros](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#outros)
+   * [Porta-malas](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#porta-malas)
 
 ## Concessionária
 A concessionária é uma das principais peças de roleplays para os jogadores do servidor, principalmente para aqueles que se envolvem em roleplays veiculares. O antigo sistema era dividido em concessionárias por tipos de veículos, cada concessionária tinha um dono, com essa reformulação, a concessionária irá ficar em um lugar só, porém irá ter todos os tipos de veículos divididos em categorias.
@@ -212,3 +215,35 @@ Exibe a lista de categorias e veículos disponíveis para compra na concessioná
 
 ### /v portamalas
 Abre ou fecha o porta-malas de seu veiculo. Se você não for proprietário do veículo ou não possuir as chaves dele motor obrigatoriamente deve está ligado para abrir o porta-malas. A trava do veículo deve está destrancada para ser usado.
+
+## Limites
+Todos os limites deste sistemas estão listados abaixo, caso tenha alguma dúvida envie uma MP para o autor deste tópico.
+
+* Limite de veículos por players é de **6**. O /v lista só irá exibir 12 veiculos, se você possuir mais de 12, o veiculo a partir do 13° irão ficar ocultos e só irão ser exibidos no /v listatexto.
+* Limite de spawn veicular para jogadores sem pacote é de **2** veículos simultâneos.
+* Limite de spawn veicular para jogadores com pacote bronze é de **2** veículos simultâneos.
+* Limite de spawn veicular para jogadores com pacote prata é de **3** veículos simultâneos.
+* Limite de spawn veicular para jogadores com pacote ouro é de **4** veículos simultâneos.
+* Limite da vida da bateria é de **100%**.
+* Limite da vida do motor é de **100%**.
+* Limite da lateria do veículo é de **100%**.
+* Limite de caracteres na placa personalizada é **8**.
+
+
+## Outros
+
+### Porta-malas
+Os veículos armazenam algumas armas, este sistema irá funcionar em dinamismo com o modelo do veiculo em questão, tendo seis diferentes tamanhos de porta-malas de acordo com o modelo de cada veiculo, totalizando 210 modelos diferentes. Veículos pequenos como Manana ou Jester terão a quantidade de 5, veículos de quatro portas e de médio porte terão 10, veículos de médio porte com preço elevado terão 15, veículos de modelo van's terão tamanho de 20, de vinte e cinco para cima são veículos extremamente grandes.
+
+Os tamanhos de porta-malas para receber as armas e os respectivos veículos.
+
+Slots | Veículos
+------------ | -------------
+5 | Alpha, Manana, Jester, Bloodring Banger, Fortune, Moonbean, Bandit, BF-Injector, Uranus, Flash, Hermes, Hotknife, Infernus, Cadrona, Dumper, Mesa, Caddy, Previon, Monster, Windsor, Cheetah, Blista Compact, Packer e Hotdog.
+10 | Merit, Landstalker, Sunrise, Tampa, Bravura, Tahoma, Elegant, Buffalo, Super GT, Elegy, Hustler, Intruder, Glendale, Savanna, Virgo, Rancher 2, Sentinel, Voodo, Esperanto, Greenwood, Sandking, Broadway, Gleandale Broke, Clover, Bullet, Rancher, Bobcat, Cabbie, Remington, Banshee, Taxi, Stafford, Phoenix, Washinton, Tornado, Premier, Comet, Vincent, Primo, Majestic, Feltzer, Nebula, Buccaneer, Euros, Emperor, Willard, ZR, Stallion, Turismo, Sabre, Blade e Oceanic.
+15 | Linerunner, Perineal, Stretcher, Romero, Admiral, Flatbed, Solair, Patriot, Walton, Regina, Tanker, Roadtrain, Slamvan, Yosemite, Sultan, Stratum, Huntley e Picador.
+20 | Pony, Rumpo, Mr. Whoopee, Topfun Van, Burrito, Camper, Journey, Sadler, DFT-300 e Sadler Broke
+25 | Secure Car, Bus, Coach, Yankee, Boxville 1 e Boxville 2
+30 | Article Trailer 1, Article Trailer 2, Article Trailer 3, Mule e Beeson
+
+A quantidade de itens do sistema de inventário é definido de forma padrão para 10 slots, independente do veículo.
