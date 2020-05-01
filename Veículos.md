@@ -33,6 +33,13 @@
 * [Limites](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#limites)
 * [Outros](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#outros)
    * [Porta-malas](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#porta-malas)
+   * [Armas vísiveis](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#armas-v%C3%ADsiveis)
+   * [Venda de veículos para a concessionária](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#venda-de-ve%C3%ADculos-para-a-concession%C3%A1ria)
+   * [Estacionamentos](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#estacionamentos)
+   * [Danos veiculares por armas de fogo](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#danos-veiculares-por-armas-de-fogo)
+   * [Destruição veicular e taxa de recuperação](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#destrui%C3%A7%C3%A3o-veicular-e-taxa-de-recupera%C3%A7%C3%A3o)
+
+***
 
 ## Concessionária
 A concessionária é uma das principais peças de roleplays para os jogadores do servidor, principalmente para aqueles que se envolvem em roleplays veiculares. O antigo sistema era dividido em concessionárias por tipos de veículos, cada concessionária tinha um dono, com essa reformulação, a concessionária irá ficar em um lugar só, porém irá ter todos os tipos de veículos divididos em categorias.
@@ -229,7 +236,6 @@ Todos os limites deste sistemas estão listados abaixo, caso tenha alguma dúvid
 * Limite da lateria do veículo é de **100%**.
 * Limite de caracteres na placa personalizada é **8**.
 
-
 ## Outros
 
 ### Porta-malas
@@ -247,3 +253,40 @@ Slots | Veículos
 30 | Article Trailer 1, Article Trailer 2, Article Trailer 3, Mule e Beeson
 
 A quantidade de itens do sistema de inventário é definido de forma padrão para 10 slots, independente do veículo.
+
+### Armas vísiveis
+Embora cada veiculo possua sua quantidade individual de slots de armazenamento de armas , uma nova função foi adicionada nos dois primeiros slots, dos quais ao utilizar ambos os slots criam um item físico da arma adicionada no porta-malas no qual você poderá edita-lo como desejar no porta-malas. Existe uma restrição contra posições erradas, como muito longe do veiculo ou muito acima do veiculo.
+
+<p align="center"><img src="https://i.imgur.com/xBB4j3u.png" width="500" height="300"></p>
+<p align="center">Edição da arma no porta-malas</p>
+
+Para evitar bugs, quando o veiculo respawnar, for estacionado ou destruído, o item é removido, porém a arma fica no armazenamento. Assim evitando bugs e problemas no script. Os slots 0 e 1 devem ser utilizados sempre que você desejar armazenar algo, os demais slots ficam bloqueados até ambos os slots serem preenchidos, desta maneira, não haverá como burlar o sistema, escondendo armas.
+
+### Venda de veículos para a concessionária
+Pensando em um sistema alternativo, que não fuja da realidade e que proporcione um bom relacionamento do player com um NPC, foi desenvolvido um sistema do qual irá fazer uma avaliação do seu veiculo e lhe oferecer uma proposta de venda para que você venda-o para a concessionária no preço que ela oferecer.
+
+<p align="center"><img src="https://i.imgur.com/xetiCfF.png" width="500" height="194"></p>
+<p align="center">Dedução de preço do valor do veículo</p>
+
+O sistema leva em conta as milhas, estado da bateria do veiculo, estado do motor do veiculo e seus opcionais (alarme, trava, immobilizer e seguro). Os opcionais a concessionária paga 50% do valor cobrado por ela em um novo. O estado do motor e bateria é calculado em cima da porcentagem que ele tem de uso. Um veiculo após sair da concessionária irá perder 30% de seu valor.
+
+O sistema pode ser utilizado como um método de consulta para saber quanto seu veiculo vale no mercado, e assim estipular um preço de venda para outros jogadores com base no preço que o NPC propôs a pagar. Veículos do tipo aéreos e navais será possível utilizar o comando /v venderconce no local do /v estacionar devido ao mesmo não conseguir ir até a concessionária.
+
+**Veículos que aparecem $0 é por que a concessionária não compra ele.**
+
+### Estacionamentos
+Para uma melhor organização, serão utilizados os atuais estacionamentos e novos estacionamentos por toda Los Santos e áreas populosas de San Andreas, dos quais apenas em tais estacionamento será possível dar **/v comprarvaga**.
+
+Se você possuir uma casa, seu veiculo poderá ser estacionado num raio de 25 metros próximo a porta de sua casa e não será cobrado nenhuma taxa. Se sua casa estiver dentro de um prédio, esta função não é habilitada, então você deverá procurar o estacionamento mais próximos para estaciona-lo.
+
+Este sistema extra foi desenvolvido para diminuir a bagunça na hora de spawnar seu veiculo, assim, não atrapalhando jogadores no dia-dia com seus veículos em algum roleplay e do nada um veiculo surgir de um spawn.
+
+### Danos veículares por armas de fogo
+A identificação dos danos nos veículos via comando, seja danos físicos como um amassado no para-choque até as perfurações por tiros. Anteriormente o servidor contava apenas com a identificação de partes do veículo com tais danos, agora ele irá mostrar também perfurações ocasionados por tiros de armas de fogo.
+
+Cada arma do Grand Theft Auto possui seu calibre, para diminuir a necessidade de expor o nome da arma usada decidimos colocar o calibre da munição que realizou a perfuração na lataria do veículo. Desta forma, ao usar o comando **/danos** você irá visualizar um retorno similar ao atual **/ferimentos** (usado em jogadores feridos), ele irá lhe especificar todos os danos naquele veiculo.
+
+As perfurações serão um fator diferencial no reparo da lataria de um veiculo, sendo cobrado mais carparts para o reparo devido a essas perfurações. As perfurações podem ocorrer mesmo com o veículo sem uso. Não será possível furar o pneu do veiculo sem ele ta ocupado.
+
+### Danos veículares por armas de fogo
+Quando um veículo for destruido dez vezes você terá que pagar uma taxa de recuperação veicular. Este valor é de 7% o preço do veículo na concessionária. Caso você possua seguro esse valor é diminuído de acordo com o seguro. Você pode ver quantas vezes o veículo foi destruído usando o **/v stats**.
