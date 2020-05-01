@@ -2,7 +2,7 @@
 
 * [Concessionária](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#concession%C3%A1ria)
 * [Atributos](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#atributos)
-   * [Motor veicular](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#motor-veicular)
+   * [Motor](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#motor)
    * [Bateria](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#bateria)
    * [Milhas](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#milhas)
    * [Combustível](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#combust%C3%ADvel)
@@ -54,7 +54,7 @@ A facilidade de uso é um dos objetivos. Cada veiculo, antes de ser comprado, po
 Se você adquirir um veiculo terrestre, ele será estacionado no estacionamento em Mulholland numa das 250 vagas disponíveis. Se você adquirir um veiculo de aéreo, ele será estacionado no aeroporto. Se você adquirir um veiculo aquático, ele será estacionado no canal de Marina.
 
 ## Atributos
-### Motor veicular
+### Motor
 O motor do veiculo é uma peça fundamental no mesmo, sendo assim, seu desgaste é notável com o passar dos tempos. Existem quatro categorias de motores e engrenagens. Um motor normal começa com o 100% (100.000) de vida útil, um motor mediano possui 50% (50.000) de vida útil e um motor que necessita de manutenção, 10% (10.000) de vida útil. Quando o motor atingir 5% (5.000) de vida útil, o veiculo poderá desligar-se sozinho no dia-dia ou "morrer" enquanto ligado. Veículos sedans utilizam o fonte de energia proveniente da gasolina e veículos do tipo SUV utilizam o Diesel, as aeronaves utilizam fontes de energias provenientes do turbo/querosene.
 
 A vida útil do motor diminui em 0.001 a cada 1 minuto enquanto o veiculo estiver ligado. O motor do veiculo é afetado quando sofrer danos físicos , tendo diminuição de 0.005 em cada colisão. Se seu carro ficar com 300.0 de HP ou desabilitado ele irá perder 0.030 de vida útil no motor no momento do desligamento do motor.
