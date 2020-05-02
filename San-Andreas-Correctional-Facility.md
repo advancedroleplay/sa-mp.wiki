@@ -117,7 +117,7 @@ Quando no **processing**, o aplicador da lei utilizará este comando para enviar
 
 * __/porta__
 
-Este comando irá abrir/fechar a porta mais próxima do oficial. __Não confunda este comando com o comando para abrir as *celas*.
+Este comando irá abrir/fechar a porta mais próxima do oficial. __Não confunda este comando com o comando para abrir as *celas*__.
 
 * __/portao__
 
