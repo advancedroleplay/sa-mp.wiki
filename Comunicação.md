@@ -60,3 +60,6 @@ Além das *MP*s, o fórum também tem uma [área In-Character](https://forum.adv
 A [internet](https://forum.advanced-roleplay.com.br/viewforum.php?f=605) é usada para a postagens de **sites onlines** (obviamente artificiais) que qualquer jogador pode interagir com. São postados sites de [loteria](https://forum.advanced-roleplay.com.br/viewtopic.php?f=605&t=86100), [divulgação de serviços](https://forum.advanced-roleplay.com.br/viewtopic.php?f=605&t=82132), [publicação de facções governamentais](https://forum.advanced-roleplay.com.br/viewtopic.php?f=605&t=81764), [apostas](https://forum.advanced-roleplay.com.br/viewtopic.php?f=605&t=85259), [lojas online](https://forum.advanced-roleplay.com.br/viewtopic.php?f=605&t=85352), e outros diversos tipos de categorias para os diversos tipos de sites online.
 
 Além de meios online, também há uma área *In-Character* para a publicação de [cartazes e pôsteres](https://forum.advanced-roleplay.com.br/viewforum.php?f=604) pelas ruas de Los Santos. Interagir socialmente em ambientes *In-Character* é importante. Senão, você parecerá um robô. 
+
+***
+> Créditos pela documentação: Vroosi
