@@ -81,4 +81,5 @@ Para adicionar um **veículo** procurado, clique em "**Adicionar um BOLO**". Voc
 
 **A área de All Points Bulletins não será explicada nesta página, já que cada facção usa-a de uma maneira singular.**
 
+***
 > Créditos pela documentação: Vroosi e Rayzeeck
