@@ -288,5 +288,5 @@ Cada arma do Grand Theft Auto possui seu calibre, para diminuir a necessidade de
 
 As perfurações serão um fator diferencial no reparo da lataria de um veiculo, sendo cobrado mais carparts para o reparo devido a essas perfurações. As perfurações podem ocorrer mesmo com o veículo sem uso. Não será possível furar o pneu do veiculo sem ele ta ocupado.
 
-### Danos veículares por armas de fogo
+### Destruição veicular
 Quando um veículo for destruido dez vezes você terá que pagar uma taxa de recuperação veicular. Este valor é de 7% o preço do veículo na concessionária. Caso você possua seguro esse valor é diminuído de acordo com o seguro. Você pode ver quantas vezes o veículo foi destruído usando o **/v stats**.
