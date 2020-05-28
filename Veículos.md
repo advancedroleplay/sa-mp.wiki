@@ -33,11 +33,11 @@
 * [Limites](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#limites)
 * [Outros](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#outros)
    * [Porta-malas](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos#porta-malas)
-   * [Armas vísiveis](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#armas-v%C3%ADsiveis)
+   * [Armas vísiveis](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/Ve%C3%ADculos#armas-v%C3%ADsiveis)
    * [Venda de veículos para a concessionária](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#venda-de-ve%C3%ADculos-para-a-concession%C3%A1ria)
-   * [Estacionamentos](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#estacionamentos)
-   * [Danos veiculares por armas de fogo](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#danos-veiculares-por-armas-de-fogo)
-   * [Destruição veicular e taxa de recuperação](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/_edit#destrui%C3%A7%C3%A3o-veicular-e-taxa-de-recupera%C3%A7%C3%A3o)
+   * [Estacionamentos](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/Ve%C3%ADculos#estacionamentos)
+   * [Danos veiculares por armas de fogo](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/Ve%C3%ADculos#danos-veiculares-por-armas-de-fogo)
+   * [Destruição veicular e taxa de recuperação](https://github.com/advancedroleplay/sa-mp/wiki/Ve%C3%ADculos/Ve%C3%ADculos#destrui%C3%A7%C3%A3o-veicular-e-taxa-de-recupera%C3%A7%C3%A3o)
 
 ***
 
